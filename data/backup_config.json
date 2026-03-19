@@ -1,0 +1,8 @@
+{
+  "ativo": true,
+  "intervalo_horas": 24,
+  "max_backups": 10,
+  "backup_ao_iniciar": true,
+  "pasta_customizada": "",
+  "ultimo_backup": "2026-03-18T20:12:28"
+}
